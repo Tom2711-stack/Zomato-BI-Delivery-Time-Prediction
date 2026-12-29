@@ -19,7 +19,7 @@ The project brings together data cleaning, exploratory data analysis, SQL-based 
 
 The project follows a simple workflow where data moves through different stages before the final results are created. MySQL is used to store the original data. The Python pipeline cleans the data and saves it as CSV files. The Jupyter Notebook is used for analysis and machine learning experiments. SQL and Power BI are then used to study the business data and present the findings.
 
-```text
+
 12 source tables in MySQL (zomato_bi)
               |
               v
@@ -51,7 +51,7 @@ The project follows a simple workflow where data moves through different stages 
                      v
              Business insights and
              final presentation
-```
+
 
 The current project uses one main Python script for data cleaning and one Jupyter Notebook for the analysis work. The trained model files are stored in the `models/` folder. Other results such as model comparisons, predictions, and feature importance files are saved in the `outputs/` folder.
 
@@ -103,7 +103,7 @@ Zomato_Project/
 │   ├── regression_feature_importance.csv
 │   ├── regression_model_comparison.csv
 │   └── regression_predictions.csv
-|
+│
 ├── powerbi/
 │   └── Zomato_BI_Delivery_Analytics.pbix
 │
