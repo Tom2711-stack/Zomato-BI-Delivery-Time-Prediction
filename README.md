@@ -68,13 +68,11 @@ The current project uses one main Python script for data cleaning and one Jupyte
 
 ## Project Structure
 
-```text
 Zomato_Project/
 │
 ├── .github/
 │
 ├── .vscode/
-│   └── settings.json
 │
 ├── data/
 │   ├── cleaned/
@@ -92,16 +90,20 @@ Zomato_Project/
 │   │   └── traffic_cleaned.csv
 │   └── transformation_log.csv
 │
+├── models/
+│   ├── delivery_time_best_model.joblib
+│   └── churn_classification_models.joblib
+│
 ├── notebooks/
 │   └── zomato_analysis.ipynb
 │
 ├── outputs/
-│   ├── churn_feature_importance
-│   ├── churn_model_comparison
-│   ├── regression_feature_importance
-│   ├── regression_model_comparison
-│   └── regression_predictions
-│
+│   ├── churn_feature_importance.csv
+│   ├── churn_model_comparison.csv
+│   ├── regression_feature_importance.csv
+│   ├── regression_model_comparison.csv
+│   └── regression_predictions.csv
+|
 ├── powerbi/
 │   └── Zomato_BI_Delivery_Analytics.pbix
 │
@@ -112,15 +114,20 @@ Zomato_Project/
 │   ├── business_insights_report.pdf
 │   └── eda_report.pdf
 │
+├── screenshots/
+│   ├── executive_overview.png
+│   ├── sales_dashboard.png
+│   └── ml_dashboard.png
+│
 ├── sql/
 │   └── Zomato_Project_Queries.sql
 │
 ├── src/
 │   └── data_pipeline.py
 │
+├── .gitignore
 ├── README.md
 └── requirements.txt
-```
 
 ## Datasets
 
@@ -208,6 +215,17 @@ The report contains six main pages that show different parts of the business:
 6. ML Dashboard
 
 City and Date slicers have been added to the relevant business pages. These filters allow users to select different cities and dates and explore the dashboard results more easily.
+
+## Screenshots
+
+### Executive Overview
+![Executive Overview](screenshots/executive_overview.png)
+
+### Sales Dashboard
+![Sales Dashboard](screenshots/sales_dashboard.png)
+
+### ML Dashboard
+![ML Dashboard](screenshots/ml_dashboard.png)
 
 ## Reports and Presentation
 
