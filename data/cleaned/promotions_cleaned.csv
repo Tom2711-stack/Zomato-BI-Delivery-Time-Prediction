@@ -1,0 +1,301 @@
+PromotionID,CouponCode,DiscountPercentage,CampaignName,StartDate,EndDate
+1,Zombcpd6,10,Late Night Cravings,12-11-2023,06-12-2023
+2,Zommmjaq,10,App Exclusive Deal,2024-02-13,2024-02-09
+3,Zomde2A6,30,Summer Splash,06/28/2023,07/31/2023
+4,Zomts3Xv,20,Great Indian Food Fest,2024.03.26,2024.05.09
+5,Zom6Synb,50,First Order Free Delivery,01/07/2023,15-01-2023
+6,Zommu60P,50,Payday Delight,02/03/2022,2022-02-18
+7,Zom69Pt4,10,First Order Free Delivery,13-08-2023,2023.09.16
+8,Zomsg9R1,10,Great Indian Food Fest,10/03/2022,11/04/2022
+9,Zomz8Xaw,30,Payday Delight,2022-07-01,2022.07.09
+10,Zomnuxal,25,Great Indian Food Fest,17-11-2023,16/12/2023
+11,Zomc5Ey1,50,First Order Free Delivery,04/28/2022,03-06-2022
+12,Zom72K4N,30,Payday Delight,2024.11.25,05/12/2024
+13,Zomq1Rar,40,Mega Cashback Week,2024-07-12,03-08-2024
+14,Zomt5Tet,30,Mega Cashback Week,01/26/2024,2024-02-12
+15,Zomktglp,30,Weekend Bonanza,2023-02-08,15-03-2023
+16,Zomkhwcu,15,Republic Day Offer,05/10/2022,2022-11-07
+17,Zomj4Vsp,15,Republic Day Offer,2022.09.16,2022.10.28
+18,Zom8Mvzn,25,Payday Delight,11/05/2024,06/03/2024
+19,Zom3G9P3,50,Late Night Cravings,08-02-2024,2024.03.14
+20,Zomncl6T,30,Payday Delight,23/04/2022,05/20/2022
+21,Zomdv8Mx,20,Summer Splash,06/12/2023,2023.12.24
+22,Zomv7Mbe,25,First Order Free Delivery,2024-10-13,24/10/2024
+23,Zom9E56H,50,Great Indian Food Fest,2024.08.07,09/11/2024
+24,Zomz6A0H,10,Festive Feast,08/07/2023,20/08/2023
+25,Zombaygk,15,Mega Cashback Week,02/02/2023,24-02-2023
+26,Zomkdruk,15,Republic Day Offer,19/05/2022,01/07/2022
+27,Zomdv1Qn,25,New User Special,2023-02-03,19-02-2023
+28,Zom6C7Ay,30,Great Indian Food Fest,27/03/2022,04/14/2022
+29,Zom7Lkxm,30,Great Indian Food Fest,11/01/2024,23-01-2024
+30,Zomt7Pgc,25,Great Indian Food Fest,2023-08-11,22-08-2023
+31,Zome7Mwr,20,Festive Feast,2024-01-13,2024-01-29
+32,Zomt6Dy1,50,First Order Free Delivery,26-02-2023,25/03/2023
+33,Zome5F2M,10,New User Special,25-03-2023,26/04/2023
+34,Zomcfrdy,20,Summer Splash,27/02/2023,03/17/2023
+35,Zomydamp,50,Monsoon Munchies,2022-05-05,11-05-2022
+36,Zomke22W,50,First Order Free Delivery,2023.06.24,07/23/2023
+37,Zomneqbk,20,Mega Cashback Week,2022-01-07,02/01/2022
+38,Zomc0Wrd,30,Mega Cashback Week,2023-02-11,11-03-2023
+39,Zomgn2K6,30,New User Special,2024-03-04,08-03-2024
+40,Zom2Nd9W,20,Weekend Bonanza,05/31/2022,06/26/2022
+41,Zomepxtu,10,First Order Free Delivery,09/05/2022,29/09/2022
+42,Zom8A4X7,25,Late Night Cravings,05-01-2024,19/01/2024
+43,Zomah73E,50,Weekend Bonanza,24-12-2022,30/01/2023
+44,Zom4Ca2P,30,Great Indian Food Fest,2023.01.21,02/12/2023
+45,Zom9Yl5G,15,Summer Splash,03-04-2022,03-05-2022
+46,Zomyu6Cv,15,Late Night Cravings,2024-06-07,14-07-2024
+47,Zomdbulb,40,Great Indian Food Fest,2022-11-16,30/12/2022
+48,Zom36Wmg,40,Late Night Cravings,2024-05-27,2024-07-11
+49,Zomhyx2Y,20,Payday Delight,11/10/2024,09/12/2024
+50,Zom4U47D,50,Great Indian Food Fest,2022.10.22,2022-11-27
+51,Zomryx4S,20,Festive Feast,08/11/2024,2024.09.06
+52,Zom19Y9G,10,Payday Delight,04/18/2022,28/05/2022
+53,Zomy69Xh,25,New User Special,03/11/2024,2024.11.12
+54,Zom153Sl,30,First Order Free Delivery,05/02/2024,15/06/2024
+55,Zomfd0Bt,50,New User Special,26-01-2024,31/01/2024
+56,Zom1Guj8,15,Summer Splash,10/21/2024,10/19/2024
+57,Zom9Tqc1,25,Late Night Cravings,15/10/2023,2023-10-21
+58,Zom9Rab9,20,Payday Delight,2023.05.04,11/06/2023
+59,Zom03Zyb,15,First Order Free Delivery,08/07/2024,23/07/2024
+60,Zomxa87K,20,Republic Day Offer,2023-09-29,2023-10-06
+61,Zomu9Asq,40,Summer Splash,12-05-2022,05/27/2022
+62,Zomz1Dct,25,Weekend Bonanza,2023-02-06,02/25/2023
+63,Zomfcc3Y,25,Mega Cashback Week,13/06/2024,2024-07-14
+64,Zomdltn4,20,Payday Delight,17-12-2023,2023-12-24
+65,Zomapl43,20,Mega Cashback Week,11/08/2023,08/23/2023
+66,Zomh1Bsf,20,Monsoon Munchies,09/01/2024,09-10-2024
+67,Zomgsmxr,20,Late Night Cravings,24/08/2023,2023-09-01
+68,Zom6Wlvw,15,Monsoon Munchies,2022.04.28,11/05/2022
+69,Zomzkhk6,15,Mega Cashback Week,2024.05.04,2024-05-12
+70,Zomnz79M,30,New User Special,14-10-2022,05/11/2022
+71,Zomkh3Lv,10,Festive Feast,28-01-2023,11-03-2023
+72,Zom2X3Md,10,Payday Delight,18/03/2023,26/03/2023
+73,Zomf9Twj,10,Late Night Cravings,16-11-2022,04/12/2022
+74,Zom2V18W,20,Late Night Cravings,2024.06.03,14-07-2024
+75,Zomglyqe,40,App Exclusive Deal,09-02-2023,22/02/2023
+76,Zom6Elga,40,First Order Free Delivery,09-04-2024,2024.04.26
+77,Zomq052J,20,Festive Feast,29-04-2023,2023-05-11
+78,Zomy6Pls,15,Summer Splash,2023.10.24,11/28/2023
+79,Zomdrake,50,Mega Cashback Week,15/08/2024,06/09/2024
+80,Zom9Ne98,40,Festive Feast,2023-07-02,2023-08-10
+81,Zomxm4Rf,15,New User Special,12-11-2023,2023.11.28
+82,Zomj3Nf9,20,Late Night Cravings,05/06/2024,03-06-2024
+83,Zomyh8M3,30,Payday Delight,08/01/2022,2022-02-21
+84,Zomjj3Gg,50,First Order Free Delivery,23-11-2022,12/11/2022
+85,Zom2Ubvj,50,Mega Cashback Week,28/10/2023,11/08/2023
+86,Zom66Fq7,25,Republic Day Offer,12-09-2024,24-10-2024
+87,Zomrqds6,30,App Exclusive Deal,04-02-2024,2024-02-15
+88,Zomzcttu,25,Festive Feast,28-01-2023,2023.02.20
+89,Zomx4Bz5,40,Festive Feast,2023.07.27,29/08/2023
+90,Zomljcnh,20,Weekend Bonanza,2024-06-16,06/22/2024
+91,Zomw4Bx8,50,Mega Cashback Week,26-11-2023,01/09/2024
+92,Zomxjwlw,20,Summer Splash,2023.06.06,2023.07.19
+93,Zomnrtxe,25,Mega Cashback Week,12/04/2022,27-05-2022
+94,Zomhayfw,20,Monsoon Munchies,2024.06.10,21/06/2024
+95,Zomnga1X,40,App Exclusive Deal,2023-04-10,25/05/2023
+96,Zommgpv6,30,Festive Feast,18/02/2024,03-03-2024
+97,Zommn0Vb,50,Late Night Cravings,2023-12-01,2024-01-02
+98,Zomsxzpf,10,New User Special,11/19/2023,02-01-2024
+99,Zomgjach,20,Republic Day Offer,10/10/2022,23/10/2022
+100,Zomvyjqr,40,Mega Cashback Week,20-12-2023,03/02/2024
+101,Zomvhujj,10,Festive Feast,2023-09-20,09/29/2023
+102,Zomnn5J7,10,Weekend Bonanza,2023.07.27,2023.08.04
+103,Zompnmrx,30,Late Night Cravings,2024-09-21,2024-09-26
+104,Zomdsg4T,40,Great Indian Food Fest,22-02-2023,19-03-2023
+105,Zom85Vxv,40,Festive Feast,16/06/2023,2023-06-23
+106,Zom5Ktjy,50,First Order Free Delivery,06/08/2024,30-08-2024
+107,Zom2977W,30,Mega Cashback Week,2023.10.29,12/02/2023
+108,Zomf22Rc,25,Monsoon Munchies,01/07/2024,07/29/2024
+109,Zoml1U8Y,30,App Exclusive Deal,09-02-2022,17-03-2022
+110,Zomsq890,10,Festive Feast,2022.10.14,2022.11.01
+111,Zom7Mlzl,15,App Exclusive Deal,21/04/2022,2022-05-27
+112,Zomj4Kyh,10,Monsoon Munchies,03/23/2023,05-04-2023
+113,Zomlkp3Q,40,Summer Splash,2022.11.22,2022-11-25
+114,Zom5Hq3L,50,Great Indian Food Fest,2023-04-29,05/30/2023
+115,Zomk85Q4,40,App Exclusive Deal,12-05-2022,2022-05-27
+116,Zom3Fe8U,30,Republic Day Offer,2024-11-27,30-11-2024
+117,Zomrs384,30,Payday Delight,2023-01-08,2023-02-06
+118,Zom49Whx,30,First Order Free Delivery,2023.12.04,08-01-2024
+119,Zomf62Sp,15,Payday Delight,10/14/2024,20-11-2024
+120,Zom323Sm,10,Monsoon Munchies,31-01-2024,03/16/2024
+121,Zoms8P21,50,App Exclusive Deal,05/09/2024,2024-10-07
+122,Zomvwmyg,15,Republic Day Offer,02/17/2023,03-03-2023
+123,Zomvavqc,20,First Order Free Delivery,2024.03.13,04/11/2024
+124,Zomv898P,40,New User Special,07/09/2022,08-08-2022
+125,Zom6B4Ap,15,App Exclusive Deal,07/26/2022,2022.08.12
+126,Zom1Vlfs,50,Republic Day Offer,22/03/2022,2022-04-13
+127,Zomyuncj,10,Republic Day Offer,2023.03.22,2023.03.27
+128,Zomrbk6U,20,App Exclusive Deal,05-01-2023,2023.02.12
+129,Zomrpa7Q,25,Great Indian Food Fest,2023-11-24,15-12-2023
+130,Zoms6Nnl,30,Payday Delight,2022.04.06,16-04-2022
+131,Zom6Mgz7,40,First Order Free Delivery,2023.05.27,2023.06.29
+132,Zom5H7Z1,20,Mega Cashback Week,19/05/2024,2024-06-13
+133,Zomvx6Uu,20,Summer Splash,2022-05-21,10-06-2022
+134,Zom8N8Xz,40,First Order Free Delivery,2023-03-16,10/04/2023
+135,Zombqzt6,10,Monsoon Munchies,2022-11-24,2022.12.08
+136,Zom92Jb0,15,Summer Splash,2024-02-20,16-03-2024
+137,Zomqjt3W,10,First Order Free Delivery,2022.05.18,2022-05-22
+138,Zommz1Qt,25,Great Indian Food Fest,18-04-2022,2022-05-05
+139,Zom526H1,50,Weekend Bonanza,30/08/2023,2023.10.10
+140,Zom6S9Es,15,Weekend Bonanza,18/05/2024,06/12/2024
+141,Zommnx14,25,Mega Cashback Week,2022.06.19,07/21/2022
+142,Zomlsvcm,10,New User Special,30/04/2024,29/05/2024
+143,Zomtl27T,15,App Exclusive Deal,2024-08-19,09/12/2024
+144,Zomlgchu,30,Mega Cashback Week,24-05-2024,29/05/2024
+145,Zom7Crlp,15,Payday Delight,13-01-2023,2023-02-02
+146,Zom1Fvn6,30,Monsoon Munchies,16-02-2024,2024.03.21
+147,Zomc4E2K,50,First Order Free Delivery,2022.04.10,19/04/2022
+148,Zom3B2Ey,40,App Exclusive Deal,05/13/2022,2022-06-05
+149,Zomazgm7,20,Mega Cashback Week,04/02/2024,2024.02.29
+150,Zomrtaqb,40,Festive Feast,12/05/2024,25-05-2024
+151,Zom2Fmg4,25,Republic Day Offer,2023.06.06,07/14/2023
+152,Zomjn6Ub,50,Payday Delight,06/02/2022,2022-02-20
+153,Zomfb4G0,15,Weekend Bonanza,2023-04-21,2023-05-28
+154,Zomwteyp,30,Monsoon Munchies,2023-02-09,2023-03-15
+155,Zomsn3Jz,40,App Exclusive Deal,2024.02.21,2024-03-21
+156,Zomca56V,40,Summer Splash,2023.07.01,2023.07.06
+157,Zommnanr,30,Payday Delight,2022-09-16,20-09-2022
+158,Zom9Rsyx,15,Late Night Cravings,03/16/2024,2024.04.25
+159,Zom3S82N,30,Festive Feast,10/26/2023,02/12/2023
+160,Zom11Fx1,15,First Order Free Delivery,15/10/2023,10/24/2023
+161,Zom99L2D,30,New User Special,2023-07-27,2023.07.24
+162,Zom1N515,40,App Exclusive Deal,2024.05.02,06/16/2024
+163,Zomfegjc,20,Great Indian Food Fest,06/01/2022,2022-02-08
+164,Zomvwx7M,40,Festive Feast,08-06-2024,07/07/2024
+165,Zomydtkw,20,Monsoon Munchies,2023-10-14,10/22/2023
+166,Zomebpsx,40,Monsoon Munchies,22-08-2024,2024.09.18
+167,Zomkpunr,30,Mega Cashback Week,10/08/2024,25/10/2024
+168,Zoms1Sh0,40,Republic Day Offer,2024-08-17,22/09/2024
+169,Zomuts9D,25,Weekend Bonanza,2023-06-19,06/24/2023
+170,Zomjudwt,40,Monsoon Munchies,08/06/2024,2024-09-18
+171,Zom37Qfc,40,Great Indian Food Fest,11/24/2023,2023-12-07
+172,Zomgcs4D,40,App Exclusive Deal,17/11/2023,15-12-2023
+173,Zom2L4Wk,15,First Order Free Delivery,27/03/2022,26-04-2022
+174,Zomqnwv2,15,Summer Splash,06/15/2023,2023-07-12
+175,Zompn5Kj,50,Republic Day Offer,28/11/2022,2022-12-16
+176,Zomejsws,20,Summer Splash,25/07/2023,08/11/2023
+177,Zomsvxdw,50,Weekend Bonanza,2023-04-09,2023.05.15
+178,Zom17Hq0,40,Summer Splash,2022.01.26,06/03/2022
+179,Zom0Me0U,10,Mega Cashback Week,2023-11-04,29/11/2023
+180,Zomjkhb4,50,App Exclusive Deal,2022-10-22,03/11/2022
+181,Zoms9U0L,40,Monsoon Munchies,12/04/2023,2023.05.25
+182,Zom1Ax89,40,First Order Free Delivery,03/22/2023,2023-05-01
+183,Zomfclvy,30,Payday Delight,22-04-2024,10-05-2024
+184,Zomk774L,10,Great Indian Food Fest,2024-08-26,2024.09.14
+185,Zomcfy14,25,Festive Feast,01/16/2023,2023.02.22
+186,Zomka42N,10,Late Night Cravings,26/03/2023,04/16/2023
+187,Zomheh0W,30,Late Night Cravings,2022-03-10,18/04/2022
+188,Zomdy1H6,40,First Order Free Delivery,07/04/2023,04/16/2023
+189,Zom2Gw3X,40,New User Special,2023-06-16,03/07/2023
+190,Zomd0G6A,40,Festive Feast,2023.11.14,2023-12-14
+191,Zomx3S3A,40,Mega Cashback Week,2022.09.24,10/10/2022
+192,Zomhx357,40,Festive Feast,14/04/2022,2022-04-19
+193,Zomw91Kf,15,Summer Splash,2024-05-12,2024-06-14
+194,Zomsnvd3,20,Mega Cashback Week,2024-11-14,19/12/2024
+195,Zom16Jft,50,Late Night Cravings,2023.08.26,09/20/2023
+196,Zomrhk2F,30,Weekend Bonanza,07/08/2023,2023.09.07
+197,Zomar0Us,50,Weekend Bonanza,07-08-2024,2024-08-11
+198,Zom9B8Kj,15,New User Special,2024.08.27,2024.09.07
+199,Zomyhh9J,30,Festive Feast,09-10-2022,13-10-2022
+200,Zomfcr7T,25,Monsoon Munchies,05/10/2024,2024-10-20
+201,Zombc95S,15,Mega Cashback Week,01/11/2023,07-02-2023
+202,Zom8Fr78,50,Payday Delight,2022.01.25,2022.02.03
+203,Zom74N3E,20,Great Indian Food Fest,03/10/2023,04/01/2023
+204,Zommyszb,50,Great Indian Food Fest,08/12/2022,2022-09-08
+205,Zom9Ecmm,20,Monsoon Munchies,08/20/2024,06/09/2024
+206,Zomarsh8,25,Weekend Bonanza,2022.11.16,06/12/2022
+207,Zomke16P,15,New User Special,2024-08-26,2024-09-25
+208,Zomlqpnw,50,Summer Splash,17-10-2023,14-11-2023
+209,Zomac9G7,25,Summer Splash,01/05/2024,03/02/2024
+210,Zom1Uahf,30,New User Special,2022-09-14,2022-10-23
+211,Zomf4Uyd,40,Monsoon Munchies,22/10/2024,2024-12-02
+212,Zom2Uw7K,40,Republic Day Offer,06/22/2022,27-06-2022
+213,Zom8Bzbc,15,Weekend Bonanza,16/05/2024,06/09/2024
+214,Zomyarsy,10,First Order Free Delivery,2024-11-25,2024-12-08
+215,Zom9Hcph,25,Weekend Bonanza,30/08/2022,30-09-2022
+216,Zomrzftf,10,Late Night Cravings,14-02-2022,2022-03-24
+217,Zom2J7Dx,20,First Order Free Delivery,2023.03.24,04/10/2023
+218,Zomu6Lyf,30,Republic Day Offer,01/11/2024,28/01/2024
+219,Zombuzcz,30,Payday Delight,2023-05-29,2023-06-25
+220,Zomdk04Y,15,App Exclusive Deal,26/02/2022,2022-03-02
+221,Zomkar3R,40,Late Night Cravings,18-02-2024,2024-02-21
+222,Zom4Kfl0,20,Payday Delight,09/08/2023,20-09-2023
+223,Zomba0Va,40,Weekend Bonanza,28-03-2024,2024.04.01
+224,Zom6Bd11,10,Weekend Bonanza,02/12/2024,15/02/2024
+225,Zomymr7U,40,Monsoon Munchies,29/03/2024,2024.04.27
+226,Zom5Wapy,20,Summer Splash,07/27/2022,2022.09.05
+227,Zomv49Zd,15,First Order Free Delivery,30-07-2022,22/08/2022
+228,Zomj2S4J,50,App Exclusive Deal,09-08-2022,2022-09-12
+229,Zom655Yp,50,Late Night Cravings,2024.08.11,2024.09.25
+230,Zomnksns,40,New User Special,14-08-2023,15-09-2023
+231,Zomvsk3K,25,Summer Splash,2022-03-22,27-03-2022
+232,Zom1Kf8P,20,New User Special,01/03/2022,2022.01.26
+233,Zomn0Eb8,20,Mega Cashback Week,2024-08-10,30-08-2024
+234,Zom3Kyec,40,Festive Feast,2023-12-03,17/12/2023
+235,Zompd2W4,20,New User Special,02-03-2023,10-03-2023
+236,Zompy36Z,40,Mega Cashback Week,07/07/2024,07/15/2024
+237,Zombwrug,20,Festive Feast,2023.06.10,20-07-2023
+238,Zom9Lf9G,40,Summer Splash,12/26/2023,07/01/2024
+239,Zomkyflc,20,Weekend Bonanza,08/01/2023,2023-08-25
+240,Zomkxzzw,50,Republic Day Offer,17-08-2022,2022-08-29
+241,Zome41Yp,10,Great Indian Food Fest,23-05-2024,06/06/2024
+242,Zom56Erp,10,Late Night Cravings,08/16/2023,26/09/2023
+243,Zomg6Ab1,30,Mega Cashback Week,2022.08.28,2022.09.19
+244,Zomx39Vu,30,App Exclusive Deal,2024.07.19,07/24/2024
+245,Zom8Zsar,50,Festive Feast,2023-03-05,2023.04.14
+246,Zoma7Mgc,25,Great Indian Food Fest,13/03/2022,2022.04.06
+247,Zom3K002,25,App Exclusive Deal,08-08-2024,2024.08.16
+248,Zom211Cp,40,App Exclusive Deal,03-12-2023,12/23/2023
+249,Zom61Gb3,20,App Exclusive Deal,30/08/2024,2024-08-25
+250,Zomaq7Jk,15,Late Night Cravings,17-03-2022,03/23/2022
+251,Zom4Cbyy,15,Payday Delight,2024.07.19,24-08-2024
+252,Zom64Z2V,10,Great Indian Food Fest,2023.01.06,06-02-2023
+253,Zomxmvgf,10,Mega Cashback Week,08-10-2024,2024.10.27
+254,Zomamc41,10,First Order Free Delivery,2024-10-05,2024-11-11
+255,Zomgmu0W,40,Mega Cashback Week,04/21/2023,2023-05-07
+256,Zom7Hzuq,30,Weekend Bonanza,2022.03.24,2022-05-04
+257,Zomf6Ua0,15,Summer Splash,16/05/2022,2022.05.25
+258,Zomuenyl,20,Festive Feast,2022.07.20,2022-08-31
+259,Zomssx0W,10,Weekend Bonanza,05/11/2023,25/11/2023
+260,Zom56Gl8,25,Weekend Bonanza,18-12-2022,08-01-2023
+261,Zomxhljj,20,Summer Splash,21/11/2022,05-01-2023
+262,Zoml5M3K,40,Late Night Cravings,26/10/2022,06-11-2022
+263,Zomlv1Ns,40,App Exclusive Deal,06/17/2022,24-07-2022
+264,Zomrze2E,30,Festive Feast,29-10-2022,2022-12-01
+265,Zom9Nw8U,30,First Order Free Delivery,2024-10-11,11/03/2024
+266,Zom1Srwb,40,Late Night Cravings,2023.05.21,2023.06.24
+267,Zom4Q00X,30,Payday Delight,08/07/2024,09/05/2024
+268,Zomxwwgt,50,Weekend Bonanza,2023.08.30,09/19/2023
+269,Zom8Pc7U,10,Summer Splash,2022-12-29,2023.01.20
+270,Zom4Qnb2,30,Summer Splash,2024-03-31,2024.04.29
+271,Zom37E21,30,Late Night Cravings,13/08/2024,15/09/2024
+272,Zomr7Dlv,30,Monsoon Munchies,02/05/2023,05/18/2023
+273,Zomuy3Z1,40,Summer Splash,2022.06.20,25/06/2022
+274,Zomqh45P,50,App Exclusive Deal,2023.11.10,12/17/2023
+275,Zomh36Fu,15,Festive Feast,11/05/2022,05/26/2022
+276,Zomwejfp,40,Monsoon Munchies,2022.06.17,06/29/2022
+277,Zomv6Zwq,20,Late Night Cravings,2022-06-06,2022-06-12
+278,Zomyyww9,40,Festive Feast,2023-05-21,01-06-2023
+279,Zom50G76,10,Weekend Bonanza,20-07-2022,08/25/2022
+280,Zom7U63N,40,Republic Day Offer,2024.03.05,17/04/2024
+281,Zom7Hwrz,25,Payday Delight,22-07-2022,22-08-2022
+282,Zomepuq9,50,Late Night Cravings,18/02/2024,07/03/2024
+283,Zomzfh2D,20,Weekend Bonanza,23-02-2022,25-03-2022
+284,Zomrqu8U,30,Republic Day Offer,2022-07-20,2022-08-21
+285,Zommj2Vh,30,Great Indian Food Fest,2023.09.21,2023-10-17
+286,Zomhq852,20,Weekend Bonanza,06/16/2024,2024.07.15
+287,Zomybzht,15,New User Special,02/09/2022,2022.09.10
+288,Zom0Qk2N,40,App Exclusive Deal,12-08-2022,27-08-2022
+289,Zomnurm3,25,Summer Splash,08/01/2024,02/20/2024
+290,Zomt7Khe,10,New User Special,2023.03.23,04/25/2023
+291,Zom8J566,10,Payday Delight,2022.07.14,08/14/2022
+292,Zomp8Q2W,15,New User Special,06/22/2023,07/07/2023
+293,Zoms2Me6,10,Mega Cashback Week,2023.03.12,2023-03-17
+294,Zomgykcz,10,Monsoon Munchies,27-01-2024,07/02/2024
+295,Zomz961A,25,Payday Delight,08/05/2023,09/13/2023
+296,Zommuy0F,20,First Order Free Delivery,2024-09-07,2024-10-20
+297,Zomz1Vls,15,Mega Cashback Week,12/01/2022,2022-01-31
+298,Zomu4Hh3,30,Republic Day Offer,2023.08.17,2023.09.18
+299,Zomq5U50,30,App Exclusive Deal,2024.07.01,2024.08.01
+300,Zomka2Zx,10,Mega Cashback Week,28-03-2023,05/02/2023

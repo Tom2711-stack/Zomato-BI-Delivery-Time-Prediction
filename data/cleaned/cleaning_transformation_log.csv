@@ -1,0 +1,7 @@
+Step,Description
+Remove exact duplicate rows,Removed exact duplicate records
+Convert blank text to missing values,Converted empty strings to NaN
+Handle missing categorical values,Filled selected categorcal fields with Unknown
+Standardise text formatting,Removed extra spaces and standardised capitalisation
+Standardise city names,Mapped common city name variations
+Convert date and time columns,Converted date and time columns to usabl formats

@@ -1,0 +1,15 @@
+Dataset,Transformation
+All tables,Removed exact duplicate rows
+All tables,Replaced blank strings with missing values
+All tables,Standardised text by trimming spaces and title casing
+customers,Converted RegistrationDate to datetime
+orders,Converted OrderDate to datetime
+delivery_partners,Converted JoiningDate to datetime
+City columns,"Standardised Bangalore, Banglore, Bombay and Calcutta"
+orders,Replaced negative FoodCost and DeliveryTimeMinutes with NaN
+customers,Replaced negative Age with NaN
+restaurants,Replaced invalid Rating and AverageCost with NaN
+menu,Replaced negative Price with NaN
+delivery_partners,Replaced negative AverageDeliveryTime with NaN
+weather,Replaced invalid Humidity values with NaN
+traffic,Replaced negative AverageSpeed with NaN
