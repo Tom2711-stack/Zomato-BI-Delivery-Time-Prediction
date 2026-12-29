@@ -265,3 +265,9 @@ The machine learning experiments also helped me understand why it is important t
 **Project:** Zomato Business Intelligence & Delivery Time Prediction Platform
 
 **Prepared by:** Tomojit Bhattacharjee
+
+## License
+
+This project was developed for academic and educational purposes.
+All rights to the original datasets and third-party resources remain
+with their respective owners.
