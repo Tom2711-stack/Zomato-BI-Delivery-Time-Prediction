@@ -82,7 +82,6 @@ Zomato_Project/
 └── requirements.txt
 ```
 
-
 ## Datasets
 
 The project uses 12 datasets that contain information about different parts of the food delivery business:
