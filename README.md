@@ -82,7 +82,6 @@ Zomato_Project/
 └── requirements.txt
 ```
 
-*The file names shown above represent the files planned for the project. Some file extensions may not be visible in VS Code because of the Explorer settings.*
 
 ## Datasets
 
